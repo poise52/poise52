@@ -14,6 +14,8 @@ I enjoy working close to the system: understanding protocols, optimizing perform
 
 If you find my projects useful, you can support their development.
 
+<a href="https://app.lava.top/553174570?tabId=donate"><img src="support-lava.svg" alt="Support on Lava.top" height="36"></a>
+
 ### 💳 CloudTips
 
 [![CloudTips](https://img.shields.io/badge/CloudTips-Donate-4B70E2?style=for-the-badge)](https://pay.cloudtips.ru/p/e961c0fa)
@@ -149,6 +151,8 @@ I prefer building things that are practical, maintainable, and technically inter
 <summary>☕ <b>Support My Open-Source Work</b></summary>
 
 If you find my projects useful, you can support their development.
+
+<a href="https://app.lava.top/553174570?tabId=donate"><img src="support-lava.svg" alt="Support on Lava.top" height="36"></a>
 
 ### 💳 CloudTips
 
