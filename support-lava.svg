@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="40" viewBox="0 0 204 40" role="img" aria-label="Support on Lava.top">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="55%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#c026d3"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="202.5" height="38.5" rx="10" fill="url(#bg)" stroke="#e9d5ff" stroke-opacity="0.35" stroke-width="1.25"/>
+  <rect x="1.5" y="1.5" width="201" height="19" rx="9" fill="url(#gloss)"/>
+  <g transform="translate(16, 11)">
+    <path d="M9 16.2s-6.75-4.35-6.75-9.15A3.95 3.95 0 0 1 6.2 3.1c1.38 0 2.34.68 2.8 1.52.46-.84 1.42-1.52 2.8-1.52a3.95 3.95 0 0 1 3.95 3.95c0 4.8-6.75 9.15-6.75 9.15Z" fill="#ffffff"/>
+  </g>
+  <text x="44" y="25" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.1">Support on Lava.top</text>
+</svg>
