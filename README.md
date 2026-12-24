@@ -1,4 +1,3 @@
-
 # Egor / poise52
 
 **Backend & Systems Developer**
@@ -36,18 +35,18 @@ Thank you for supporting independent open-source development.
 
 ## Featured Projects
 
-### [amae](https://github.com/poise52/amae)
-**A JavaScript package manager written in Rust.**
+### [SpotyGo](https://github.com/poise52/SpotyGo)
+**A lightweight, music-only Spotify desktop client written in Go.**
 
-A content-addressable package manager designed to avoid redundant files and speed up dependency installation.
+A pure-Go, zero-CGO client with a small memory footprint and no podcasts or promo clutter.
 
-- Global content-addressable storage
-- Hard-linked dependencies
-- Workspace and lockfile support
-- Embedded scripting with Lua and JavaScript/TypeScript
-- Cross-platform native binaries
+- Spotify Web API with OAuth 2.0 PKCE
+- Lossless playback through Spotify Soloist
+- Jam support with live queue sync
+- `⌘K` / `Ctrl+K` command palette, English and Russian UI
+- macOS, Windows, and Linux
 
-**Tech:** Rust, Tokio, V8
+**Tech:** Go, Wails v3, Nuxt 4, shadcn-vue
 
 ### [USBview HS](https://github.com/poise52/USBview-HS)
 **A native USB inspector and device manager for macOS.**
@@ -85,11 +84,24 @@ Exploring low-level network I/O, memory management, and event-driven architectur
 
 **Tech:** Zig, TCP/IP, kqueue
 
+### [amae](https://github.com/poise52/amae)
+**A JavaScript package manager written in Rust.**
+
+A content-addressable package manager designed to avoid redundant files and speed up dependency installation.
+
+- Global content-addressable storage
+- Hard-linked dependencies
+- Workspace and lockfile support
+- Embedded scripting with Lua and JavaScript/TypeScript
+- Cross-platform native binaries
+
+**Tech:** Rust, Tokio, V8
+
 ---
 
 ## Open Source Contributions
 
-I contribute to [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui), an open-source proxy and server management panel.
+I contribute to [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui), an open-source proxy and server management panel, and [quill](https://github.com/shinycake/quill), a Telegram desktop client written in Rust.
 
 ### [Native TUIC v5 Server — PR #6577](https://github.com/MHSanaei/3x-ui/pull/6577)
 **Merged · October 2026**
@@ -111,6 +123,17 @@ Implemented native Discord notifications using the Discord REST API and the exis
 - Rate limiting and credential protection
 - Dedicated settings interface and automated tests
 
+### More merged pull requests
+
+| Project | Pull request | Change |
+| --- | --- | --- |
+| 3x-ui | [#6875](https://github.com/MHSanaei/3x-ui/pull/6875) | Preserved TUIC client identity for Xray user-based routing |
+| 3x-ui | [#6723](https://github.com/MHSanaei/3x-ui/pull/6723) | Fixed TUIC client speed display and certificate button layout |
+| 3x-ui | [#6513](https://github.com/MHSanaei/3x-ui/pull/6513) | Documented the Discord bot in READMEs, guides, and locales |
+| 3x-ui | [#6511](https://github.com/MHSanaei/3x-ui/pull/6511) | Documented TUIC v5 in READMEs, guides, and protocol references |
+| quill | [#1546](https://github.com/shinycake/quill/pull/1546) | Fixed Telegram mini apps rendering as a blank screen |
+| quill | [#1541](https://github.com/shinycake/quill/pull/1541) | Kept queued mini app commands across the initial shell navigation |
+
 ---
 
 ## Tech Stack
@@ -120,8 +143,8 @@ Implemented native Discord notifications using the Discord REST API and the exis
 | Backend | Go, Rust, Python, FastAPI, Node.js |
 | Systems | Zig, Haskell, Linux, macOS |
 | Networking | TCP/IP, UDP, QUIC, SOCKS5, Xray |
-| Frontend | TypeScript, JavaScript, Vue, React, SwiftUI |
-| Desktop | Tauri, SwiftUI |
+| Frontend | TypeScript, JavaScript, Vue, Nuxt, shadcn-vue, React, SwiftUI |
+| Desktop | Wails, Tauri, SwiftUI |
 | Infrastructure | Docker, Nginx, Git, CI/CD |
 | Databases | PostgreSQL, SQLite |
 
