@@ -8,6 +8,26 @@ I enjoy working close to the system: understanding protocols, optimizing perform
 
 [Portfolio](https://amaecp.xyz/#about) · [Telegram](https://t.me/equipoise1) · [Email](mailto:equipoise52@gmail.com)
 
+### GitHub Stats
+
+<div align="center">
+
+  <picture>
+  <source media="(prefers-color-scheme: white)" srcset="https://github-readme-stats-fast.vercel.app/api?username=poise52&show_icons=true&theme=radical">
+  <img alt="GitHub stats" src="https://github-readme-stats-fast.vercel.app/api?username=poise52&show_icons=true&theme=default">
+</picture>
+<br><br>
+<picture>
+  <source media="(prefers-color-scheme: white)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=poise52&theme=radical">
+  <img alt="Top Langs" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=poise52&theme=default">
+</picture>
+
+  <br><br>
+  
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=poise52&theme=white&hide_border=true" alt="streak" />
+
+</div>
+<br>
 <details>
 <summary>☕ <b>Support My Open-Source Work</b></summary>
 
